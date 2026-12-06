@@ -4,7 +4,7 @@
 **Candidate Name:** Deep Joshi
 **Institution & Roll Identifier:** VIT Bhopal University 
 **GitHub Repository Link:** (https://github.com/Deep-Joshi-267/Problem_3_Adversarial-Market-Making-Agent.git) 
-**Target Commit Hash:** [Exact Commit SHA]  
+**Target Commit Hash:** ddbf1980f62af1864049835559e7f3a906bb13e6  
 
 ## 1. Problem Definition
 Automated market makers earn the bid-ask spread by continuously quoting two-sided limit orders. However, they face **adverse selection** from informed ("toxic") traders who trade ahead of directional price moves, leaving the market maker with losing inventory. The goal is to maximize risk-adjusted spread capture while remaining resilient against toxic order flow and inventory risk.
